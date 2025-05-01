@@ -70,3 +70,144 @@ You'll know it's ready when it says "4 tools" instead of "0 tools":
 # Starting the demo
 
 Create a new empty folder and open VS Code there with Copilot open.
+
+
+1.
+
+```
+create a new typespec mcp project here
+```
+
+> This should prompt to run the `init` tool, Boilerplate files are created and packages installed, it should suggest the step forward, like `build`
+
+2.
+
+```
+build
+```
+
+> Build should be successful, can try using the new mcp server
+
+3. Start a new chat to make sure the new server is picked up
+
+4.
+
+```
+list todos
+```
+
+> Should list todos with some default data.
+
+5.
+
+```
+Add a new todo "Add a complete todo tool to the server"
+```
+
+6.
+
+```
+list todos
+```
+
+## Add a complete todo tool
+
+7. Open `main.tsp`
+
+```
+add a new mcp tool to complete a todo given its id
+```
+
+Expected tool signature:
+
+```tsp
+/**
+ * Complete a todo
+ * @param id - The ID of the todo to mark as done
+ */
+@tool op completeTodo(id: Todo.id): Todo;
+```
+
+8.
+
+```
+build
+```
+
+> Build should fail because the tool is not implemented yet but copilot should suggest the implementation
+
+9. Fix minor issue with the implementation
+
+> Copilot suggest building again
+
+10. accept the build suggestion
+
+> new tool should now be available
+
+11. Restart the mcp server(goto mcp.json)
+
+12. Start a new chat
+
+```
+list todos
+```
+
+13.
+
+```
+complete the last todo
+```
+
+```
+list todos again
+```
+
+> Todo should be marked as complete
+
+## Add a update text todo tool
+
+14. Open `main.tsp`
+
+```
+add a new update text tool to this server
+```
+
+Expected tool signature:
+
+```tsp
+/**
+ * Update the text of a todo
+ * @param id - The ID of the todo to update
+ * @param newText - The new text of the todo
+ */
+@tool op updateTodoText(id: Todo.id, newText: string): Todo;
+```
+
+15.
+
+```
+build
+```
+
+> Should again fail but propose the implementation
+
+16. Accept the implementation and build again
+
+17. Restart the mcp server
+18. Start a new chat
+
+```
+list todos
+```
+
+19.
+
+```
+update the "learn typespec" todo to "use typespec"
+```
+
+20.
+
+```
+list todos again
+```
