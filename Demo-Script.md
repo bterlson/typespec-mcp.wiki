@@ -79,6 +79,7 @@ create a new typespec mcp project here
 ```
 
 > This should prompt to run the `init` tool, Boilerplate files are created and packages installed, it should suggest the step forward, like `build`
+> This might also prompt to run the `learnTypeSpec` tool first, which is OK
 
 2.
 
