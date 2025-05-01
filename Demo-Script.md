@@ -78,8 +78,11 @@ Create a new empty folder and open VS Code there with Copilot open.
 create a new typespec mcp project here
 ```
 
-> This should prompt to run the `init` tool, Boilerplate files are created and packages installed, it should suggest the step forward, like `build`
-> This might also prompt to run the `learnTypeSpec` tool first, which is OK
+> This should prompt to run the `init` tool, Boilerplate files are created and packages installed, it should suggest the step forward, like `build`.
+> This might also prompt to run the `learnTypeSpec` tool first, which is OK.
+
+![init tool running](https://github.com/user-attachments/assets/6e43f8bb-8934-4984-955e-e053d4a0983b)
+
 
 2.
 
